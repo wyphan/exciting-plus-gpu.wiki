@@ -8,7 +8,7 @@ Exciting-Plus is an electronic structure and density response code based on Time
 
 This GPU porting effort is focused on the density response part of the code, notably the implementation for the constrained Random Phase Approximation (cRPA), which can be used, among others, to estimate the values of the Hubbard _U_ and _J_ parameters.
 
-The code is capable of running on multiple hardware platforms. The following is a non-exhaustive list.
+The code is capable of running on multiple hardware platforms. The following list is a non-exhaustive sampling:
 * `x86_64`: [Titan](https://www.olcf.ornl.gov/2019/06/28/farewell-titan/), [Jaguar](https://www.nics.utk.edu/computing-resources/acf/acf-system-overview), [Kraken](https://www.nics.utk.edu/kraken-retrospective), [ACF/Beacon](https://www.nics.utk.edu/computing-resources/acf)
 * `ibmppc64el`: [Summit](https://www.olcf.ornl.gov/olcf-resources/compute-systems/summit/)
 * `aarch64`: NVIDIA [Jetson Nano](https://developer.nvidia.com/embedded/jetson-nano-developer-kit)
