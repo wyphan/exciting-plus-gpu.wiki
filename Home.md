@@ -1,6 +1,6 @@
 **Welcome to the wiki for the `exciting-plus` GPU port!**
 
-_Last updated: April 20, 2020 (WYP)_
+_Last updated: April 29, 2020 (WYP)_
 
 ***
 
@@ -15,6 +15,6 @@ The code is capable of running on multiple hardware platforms. The following lis
 
 For more information, please refer to the following articles:
 * Anton Kozhevnikov, Adolfo G. Eguiluz and Thomas C. Schulthess (2010), "Toward First Principles Electronic Structure Simulations of Excited States and Strong Correlations in Nano- and Materials Science", _SC '10: Proceedings of the 2010 ACM/IEEE International Conference for High Performance Computing, Networking, Storage and Analysis_, New Orleans, LA, 2010, pp. 1-10 doi:[10.1109/SC.2010.55](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=5644911&isnumber=5644843)
-* Casey Eichstaedt, Yi Zhang, Pontus Laurell, Satoshi Okamoto, and Adolfo G. Eguiluz (2019), "Deriving models for the Kitaev spin-liquid candidate material alpha-RuCl3 from first principles", _Physical Review B_ *100*, 075110 (2019), doi:[10.1103/PhysRevB.100.075110](https://link.aps.org/doi/10.1103/PhysRevB.100.075110)
+* Casey Eichstaedt, Yi Zhang, Pontus Laurell, Satoshi Okamoto, and Adolfo G. Eguiluz (2019), "Deriving models for the Kitaev spin-liquid candidate material &#945;-RuCl<sub>3</sub> from first principles", _Physical Review B_ *100*, 075110 (2019), doi:[10.1103/PhysRevB.100.075110](https://link.aps.org/doi/10.1103/PhysRevB.100.075110)
 
 Disclaimer: Currently the code is undergoing a major optimization effort. Please e-mail us if you encounter any difficulties compiling/running, or would like to report a bug. Suggestions are welcome.
